@@ -1,0 +1,34 @@
+# 青简（qingjian）— ai-pdf-chatbot-langchain 收编版
+
+> 青简 — 收编存档与社区延续版 of mayooear/ai-pdf-chatbot-langchain (AI PDF chatbot agent built with LangChain & LangGraph )
+
+## About
+
+- Upstream project: https://github.com/mayooear/ai-pdf-chatbot-langchain
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- backend/
+- docs/
+- frontend/
+- scripts/
+
+## Key files
+- .dockerignore
+- .eslintrc.cjs
+- .gitignore
+- .prettierrc
+- ACKNOWLEDGMENTS.md
+- LICENSE
+- NOTICE
+- README.md
+- llms.txt
+- package.json
